@@ -201,7 +201,7 @@ function ChatSidebar() {
         <div
           aria-hidden="true"
           onClick={toggle}
-          className="fixed inset-0 z-40 bg-black/50"
+          className="fixed inset-0 z-[55] bg-black/50"
           style={{ transition: shouldAnimate ? `opacity ${duration}ms ease-out` : 'none' }}
         />
       )}
@@ -209,8 +209,10 @@ function ChatSidebar() {
         className={cn(
           'fixed left-0 top-0 bottom-0 flex flex-col',
           'border-r border-foreground/8 overflow-hidden',
-          // Raise above the scrim (and sticky header) when overlaying.
-          overlayOpen ? 'z-50' : 'z-40',
+          // Raise above the scrim, and both above the sticky header, when
+          // overlaying. The header sits at the design system's own z-50: its
+          // precompiled utilities beat the z-30 passed in className.
+          overlayOpen ? 'z-[60]' : 'z-40',
         )}
         style={{
           width: sidebarWidth,
@@ -408,8 +410,11 @@ export function KnowledgeShell({ children }: { children: React.ReactNode }) {
     [router],
   )
 
+  // `contents` gives the wrapper no box of its own. A sticky element sticks only
+  // within its parent's box, and a wrapper exactly as tall as the header left it
+  // nowhere to stick, so the header scrolled away with the page.
   const header = (
-    <div onClickCapture={onHeaderClickCapture}>
+    <div className="contents" onClickCapture={onHeaderClickCapture}>
       <Header
         sticky={false}
         className="sticky top-0 z-30 backdrop-blur-3xl bg-[var(--color-surface)]/60 supports-[backdrop-filter]:bg-[var(--color-surface)]/50"

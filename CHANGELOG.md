@@ -33,6 +33,14 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## 2026-12-02 — The Library's header stays in view
+
+The header in the Library and on `/inception` was meant to stick, and scrolled away with the page instead.
+
+- The div around it, which keeps its links from reloading the page, was exactly as tall as the header, so a sticky header had nowhere to stick. The div now has no box of its own (`display: contents`).
+- On phones, Cosmo's open sidebar now covers the header. The header had been sitting on top of it and hiding the button that collapses it.
+- The phone menu's close button is fixed in the design system: [opencosmos-ui#81](https://github.com/opencosmos-ai/opencosmos-ui/pull/81). It reaches this site when `@opencosmos/ui` is next upgraded here.
+
 ## 2026-11-18 — Next.js 16.4.6, for two `use cache` advisories
 
 Next.js 16.4.3 carried two moderate advisories, [GHSA-vc7v-qv4w-wrv8](https://github.com/advisories/GHSA-vc7v-qv4w-wrv8) (a cache leak across root param values) and [GHSA-mfr8-8qww-v76h](https://github.com/advisories/GHSA-mfr8-8qww-v76h) (information disclosure through `unstable_cache()`), both fixed in 16.4.5. The site uses neither `use cache` nor `unstable_cache()`, so it wasn't exposed.
