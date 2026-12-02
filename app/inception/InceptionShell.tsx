@@ -181,7 +181,7 @@ function ChatSidebar() {
         <div
           aria-hidden="true"
           onClick={toggle}
-          className="fixed inset-0 z-40 bg-black/50"
+          className="fixed inset-0 z-[55] bg-black/50"
           style={{ transition: shouldAnimate ? `opacity ${duration}ms ease-out` : 'none' }}
         />
       )}
@@ -189,7 +189,7 @@ function ChatSidebar() {
         className={cn(
           'fixed left-0 top-0 bottom-0 flex flex-col',
           'border-r border-foreground/8 overflow-hidden',
-          overlayOpen ? 'z-50' : 'z-40',
+          overlayOpen ? 'z-[60]' : 'z-40',
         )}
         style={{ width: sidebarWidth, backgroundColor: isOpen ? 'var(--color-surface)' : '#000000', transition: sidebarTransition }}
       >
@@ -315,8 +315,9 @@ export function InceptionShell({ children }: { children: React.ReactNode }) {
     [router],
   )
 
+  // `contents`, so the header can stick (same rationale as KnowledgeShell).
   const header = (
-    <div onClickCapture={onHeaderClickCapture}>
+    <div className="contents" onClickCapture={onHeaderClickCapture}>
       <Header
         sticky={false}
         className="sticky top-0 z-30 backdrop-blur-3xl bg-[var(--color-surface)]/60 supports-[backdrop-filter]:bg-[var(--color-surface)]/50"
