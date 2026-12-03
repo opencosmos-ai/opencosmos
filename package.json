@@ -18,7 +18,7 @@
     "@anthropic-ai/sdk": "^0.68.0",
     "@marsidev/react-turnstile": "^1.5.0",
     "@opencosmos/constellation": "0.2.0",
-    "@opencosmos/ui": "^1.10.3",
+    "@opencosmos/ui": "^1.13.2",
     "@upstash/ratelimit": "^2.0.8",
     "@upstash/redis": "^1.37.0",
     "@upstash/vector": "^1.2.3",
