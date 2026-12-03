@@ -33,6 +33,10 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## 2026-12-02 — The phone menu closes again
+
+`@opencosmos/ui` 1.10.3 → 1.13.2. On a phone, the header's menu covered its own close button, so the only way out was to follow a link. The fix and its cause are in [opencosmos-ui#81](https://github.com/opencosmos-ai/opencosmos-ui/pull/81). Nothing else in the lockfile moved.
+
 ## 2026-12-02 — The Library's header stays in view
 
 The header in the Library and on `/inception` was meant to stick, and scrolled away with the page instead.

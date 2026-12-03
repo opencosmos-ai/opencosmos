@@ -24,8 +24,8 @@ importers:
         specifier: 0.2.0
         version: 0.2.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@opencosmos/ui':
-        specifier: ^1.10.3
-        version: 1.10.3(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@dnd-kit/sortable@10.0.0(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3))(@dnd-kit/utilities@3.2.2(react@19.2.3))(@hookform/resolvers@3.10.0(react-hook-form@7.70.0(react@19.2.3)))(@react-sigma/core@5.0.6(graphology@0.26.0(graphology-types@0.24.8))(react@19.2.3)(sigma@3.0.2(graphology-types@0.24.8)))(@tanstack/react-table@8.21.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@types/react-dom@19.2.3(@types/react@19.2.13))(@types/react@19.2.13)(date-fns@4.1.0)(framer-motion@12.23.26(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(graphology@0.26.0(graphology-types@0.24.8))(immer@11.1.3)(react-day-picker@9.13.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(sigma@3.0.2(graphology-types@0.24.8))(use-sync-external-store@1.6.0(react@19.2.3))(zod@3.25.76)
+        specifier: ^1.13.2
+        version: 1.13.2(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@dnd-kit/sortable@10.0.0(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3))(@dnd-kit/utilities@3.2.2(react@19.2.3))(@hookform/resolvers@3.10.0(react-hook-form@7.70.0(react@19.2.3)))(@react-sigma/core@5.0.6(graphology@0.26.0(graphology-types@0.24.8))(react@19.2.3)(sigma@3.0.2(graphology-types@0.24.8)))(@tanstack/react-table@8.21.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@types/react-dom@19.2.3(@types/react@19.2.13))(@types/react@19.2.13)(date-fns@4.1.0)(framer-motion@12.23.26(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(graphology@0.26.0(graphology-types@0.24.8))(immer@11.1.3)(react-day-picker@9.13.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(sigma@3.0.2(graphology-types@0.24.8))(use-sync-external-store@1.6.0(react@19.2.3))(zod@3.25.76)
       '@upstash/ratelimit':
         specifier: ^2.0.8
         version: 2.0.8(@upstash/redis@1.37.0)
@@ -597,11 +597,11 @@ packages:
       react: ^19.2.1
       react-dom: ^19.2.1
 
-  '@opencosmos/tokens@1.0.1':
-    resolution: {integrity: sha512-AHQ4WlmN7mkfa4R2gU3Gvp1L4z6mOiPVrsJA+BskXbjfIHFNjonDXmIq91tiXviDZp/890vgQOr+Y1HA3j2l1A==}
+  '@opencosmos/tokens@1.0.2':
+    resolution: {integrity: sha512-6LBuGuDHzKV4AjiXh5f36bsGj84MjZd5G6RwDzN1yO075di/qTPaDyShksqdng/b1Fp+NV6wflfRnueHvjzG2g==}
 
-  '@opencosmos/ui@1.10.3':
-    resolution: {integrity: sha512-GT5phk5+kovnqo2KLOpVnDjIx8UZSYdI1ZodaXVtaBnPQGHGup5RT1ucn5+0inR3erOAVSyxdcCN3J0Is6Z/Pw==}
+  '@opencosmos/ui@1.13.2':
+    resolution: {integrity: sha512-5A8Dlgii7XoOYmTOB3Ns8PkKl+MeaTDVlrmNNgWaYX5aVemD3z5NMgZk7x8xK/4mymQK5TnbM48gNBMYV+RUTQ==}
     hasBin: true
     peerDependencies:
       '@dnd-kit/core': ^6.3.1
@@ -2787,14 +2787,14 @@ snapshots:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
 
-  '@opencosmos/tokens@1.0.1': {}
+  '@opencosmos/tokens@1.0.2': {}
 
-  '@opencosmos/ui@1.10.3(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@dnd-kit/sortable@10.0.0(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3))(@dnd-kit/utilities@3.2.2(react@19.2.3))(@hookform/resolvers@3.10.0(react-hook-form@7.70.0(react@19.2.3)))(@react-sigma/core@5.0.6(graphology@0.26.0(graphology-types@0.24.8))(react@19.2.3)(sigma@3.0.2(graphology-types@0.24.8)))(@tanstack/react-table@8.21.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@types/react-dom@19.2.3(@types/react@19.2.13))(@types/react@19.2.13)(date-fns@4.1.0)(framer-motion@12.23.26(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(graphology@0.26.0(graphology-types@0.24.8))(immer@11.1.3)(react-day-picker@9.13.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(sigma@3.0.2(graphology-types@0.24.8))(use-sync-external-store@1.6.0(react@19.2.3))(zod@3.25.76)':
+  '@opencosmos/ui@1.13.2(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@dnd-kit/sortable@10.0.0(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3))(@dnd-kit/utilities@3.2.2(react@19.2.3))(@hookform/resolvers@3.10.0(react-hook-form@7.70.0(react@19.2.3)))(@react-sigma/core@5.0.6(graphology@0.26.0(graphology-types@0.24.8))(react@19.2.3)(sigma@3.0.2(graphology-types@0.24.8)))(@tanstack/react-table@8.21.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@types/react-dom@19.2.3(@types/react@19.2.13))(@types/react@19.2.13)(date-fns@4.1.0)(framer-motion@12.23.26(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(graphology@0.26.0(graphology-types@0.24.8))(immer@11.1.3)(react-day-picker@9.13.0(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-hook-form@7.70.0(react@19.2.3))(react@19.2.3)(sigma@3.0.2(graphology-types@0.24.8))(use-sync-external-store@1.6.0(react@19.2.3))(zod@3.25.76)':
     dependencies:
       '@dnd-kit/core': 6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@dnd-kit/sortable': 10.0.0(@dnd-kit/core@6.3.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@dnd-kit/utilities': 3.2.2(react@19.2.3)
-      '@opencosmos/tokens': 1.0.1
+      '@opencosmos/tokens': 1.0.2
       '@radix-ui/react-accordion': 1.2.14(@types/react-dom@19.2.3(@types/react@19.2.13))(@types/react@19.2.13)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-alert-dialog': 1.1.17(@types/react-dom@19.2.3(@types/react@19.2.13))(@types/react@19.2.13)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@radix-ui/react-aspect-ratio': 1.1.10(@types/react-dom@19.2.3(@types/react@19.2.13))(@types/react@19.2.13)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
